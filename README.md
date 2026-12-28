@@ -6,7 +6,7 @@ My 6-month Data Analytics Internship learning journal, documenting weekly progre
 
 **Program:** SrashtaSoft Data Analytics Internship (6 months)
 
-**Started:** 22 December 2026
+**Started:** 15 December 2026
 
 ## My Goals
 - Learn data cleaning and data analysis.
